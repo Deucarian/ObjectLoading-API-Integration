@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.object-loading.api-integration",
-  "displayName": "Deucarian Object Loading API Integration",
+  "displayName": "KernKit Object Loading API Integration",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
