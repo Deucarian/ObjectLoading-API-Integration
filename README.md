@@ -1,9 +1,9 @@
-# Deucarian Object Loading API Integration
+# KernKit Object Loading API Integration
 
 ## Overview
 
 `com.deucarian.object-loading.api-integration` is an optional UPM package that
-adapts API to Deucarian Object Loading, including optimized AssetBundle
+adapts API to KernKit Object Loading, including optimized AssetBundle
 transport and exact-origin authentication decisions.
 
 The core `com.deucarian.object-loading` package has no API dependency. Use this integration only when downloads should go through API request handling.
@@ -12,7 +12,7 @@ Migration note: replace old manifest entries for `com.deucarian.object-loading.a
 
 ## When To Use This
 
-Use this package when a project already uses Deucarian Object Loading and wants its object-download step to run through Deucarian API request handling, authentication, headers, timeouts, cancellation, byte responses, and API error mapping.
+Use this package when a project already uses KernKit Object Loading and wants its object-download step to run through KernKit API request handling, authentication, headers, timeouts, cancellation, byte responses, and API error mapping.
 
 Do not use this package for Session lifecycle, backend object/version resolution, direct Object Loading runtime behavior, package installation, caching policy, Addressables, glTF loading, or material/render-pipeline repair. Resolve the final URL elsewhere, then pass it into `ObjectLoadRequest`.
 
@@ -192,7 +192,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
